@@ -1,86 +1,56 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mustafa Jawad — Selected web projects</title>
-  <meta name="description" content="Web development projects by Mustafa Jawad, from Arabic storefronts and ordering tools to a two-player guessing game.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath fill='%23e93415' d='M0 0H10V10H0Z'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-ar="مصطفى جواد — مطوّر ويب">Mustafa Jawad — Web developer</title>
+  <meta name="description" content="Web development projects by Mustafa Jawad, including TalabLink, Karum, Face Off, Art Space IQ and What Is Happening.">
+  <script src="language.js"></script>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body id="top">
 <header>
-  <h1>Mustafa Jawad<span>.</span></h1>
-  <a href="https://github.com/Nachos0">GitHub ↗</a>
+  <nav>
+    <a href="index.html" aria-current="page"><span lang="en">Home</span><span lang="ar">الرئيسية</span></a>
+    <a href="projects.html"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
+    <button id="language" hidden><span lang="ar">العربية</span><span lang="en">English</span></button>
+  </nav>
+  <h1><span lang="en">Mustafa Jawad</span><span lang="ar">مصطفى جواد</span><i>.</i></h1>
 </header>
 <main>
   <div class="intro">
-    <h2>Selected projects</h2>
-    <p>I build web apps in Arabic and English. I’m finishing college and looking for a junior frontend or full-stack role.</p>
+    <p><span lang="en">I build web apps in Arabic and English. I’m finishing college and looking for a junior frontend or full-stack role.</span><span lang="ar">أطوّر تطبيقات ويب بالعربية والإنجليزية. أوشكت على التخرّج وأبحث عن فرصة عمل في تطوير الواجهات الأمامية أو تطوير تطبيقات الويب المتكاملة.</span></p>
+    <a href="https://github.com/Nachos0"><bdi>GitHub ↗</bdi></a>
   </div>
-  <section aria-labelledby="talablink-title">
-  <article id="talablink">
-    <div class="info">
-      <span class="number" aria-hidden="true">01 / A</span>
-      <h3 id="talablink-title">TalabLink</h3>
-      <p>Small shops share a catalog link. Customers fill a cart and send their order through WhatsApp. Sellers manage products and orders from a dashboard.</p>
-      <p class="tools">Next.js, TypeScript, Prisma, PostgreSQL</p>
-      <div class="links"><a href="https://github.com/Nachos0/talablink" aria-label="TalabLink source on GitHub">Source ↗</a></div>
-    </div>
-    <a class="photo" href="talablink.jpg" aria-label="Enlarge TalabLink screenshot">
-      <img src="talablink.jpg" alt="Arabic storefront introduction with a blue shopping bag" width="1280" height="820">
+  <div class="index">
+    <a href="projects.html#talablink"><bdi class="number" dir="ltr">01 / A</bdi>
+      <img src="images/storefront.jpg" width="1280" height="820" alt="">
+      <strong><span lang="en">TalabLink</span><span lang="ar">رابط طلب</span></strong><i aria-hidden="true">→</i>
     </a>
-  </article>
-  <article id="application">
-    <div class="info">
-      <span class="number" aria-hidden="true">01 / B</span>
-      <h3>TalabLink for reps</h3>
-      <p>The second part of TalabLink is a short application for sales reps. It explains how commissions work in Iraqi Arabic and sends the completed form to Google Sheets.</p>
-      <p class="tools">TypeScript, Next.js, Zod</p>
-      <div class="links"><a href="https://repsapply-tl.vercel.app/">View page ↗</a> <a href="https://github.com/Nachos0/talablink-rep-application" aria-label="Sales rep application source on GitHub">Source ↗</a></div>
-    </div>
-    <a class="photo" href="application.jpg" aria-label="Enlarge Sales rep application screenshot">
-      <img src="application.jpg" alt="Arabic sales rep page with a sample restaurant listing" width="1280" height="820">
+    <a href="projects.html#application"><bdi class="number" dir="ltr">01 / B</bdi>
+      <img src="images/rep-application.jpg" width="1280" height="820" alt="">
+      <strong><span lang="en">TalabLink for reps</span><span lang="ar">رابط طلب للمندوبين</span></strong><i aria-hidden="true">→</i>
     </a>
-  </article>
-</section>
-  <article id="karum">
-    <div class="info">
-      <span class="number" aria-hidden="true">02</span>
-      <h3>Karum</h3>
-      <p>A shop owner can order stock from a phone. On the other side, a supplier can check new orders, see what’s running low and compare sales across dates.</p>
-      <p class="tools">React, Flutter, C#, PostgreSQL</p>
-      <div class="links"><a href="https://github.com/Nachos0/karum-marketplace" aria-label="Karum source on GitHub">Source ↗</a></div>
-    </div>
-    <figure><a class="photo" href="karum.jpg" aria-label="Enlarge Karum screenshot">
-      <img src="karum.jpg" alt="Karum merchant dashboard with illustrative sales, orders and inventory data" width="1280" height="900" loading="lazy">
-    </a><figcaption>Merchant dashboard with sample data</figcaption></figure>
-  </article>
-  <article id="face">
-    <div class="info">
-      <span class="number" aria-hidden="true">03</span>
-      <h3>Face Off</h3>
-      <p>Two friends each get a secret face. Ask yes or no questions and cross people off your board. A wrong guess gives your friend the next turn.</p>
-      <p class="tools">React, Next.js, Redis</p>
-      <div class="links"><a href="https://webgame-zeta.vercel.app/">Play ↗</a> <a href="https://github.com/Nachos0/face-off" aria-label="Face Off source on GitHub">Source ↗</a></div>
-    </div>
-    <a class="photo" href="face.jpg" aria-label="Enlarge Face Off screenshot">
-      <img src="face.jpg" alt="Face Off lobby with a contact sheet of portraits" width="1280" height="820" loading="lazy">
+    <a href="projects.html#karum"><bdi class="number" dir="ltr">02</bdi>
+      <img src="images/dashboard.jpg" width="1280" height="900" alt="">
+      <strong><span lang="en">Karum</span><span lang="ar">كارم</span></strong><i aria-hidden="true">→</i>
     </a>
-  </article>
-  <article id="art">
-    <div class="info">
-      <span class="number" aria-hidden="true">04</span>
-      <h3>Art Space IQ</h3>
-      <p>A café and gallery site in Arabic and English. The staff can post exhibitions, update the menu and choose which artwork goes on the front page.</p>
-      <p class="tools">Next.js, Tailwind CSS, Supabase</p>
-      <div class="links"><a href="https://art-space-iq-demo.vercel.app/">Visit site ↗</a> <a href="https://github.com/Nachos0/art-space-iq" aria-label="Art Space IQ source on GitHub">Source ↗</a></div>
-    </div>
-    <a class="photo" href="art.jpg" aria-label="Enlarge Art Space IQ screenshot">
-      <img src="art.jpg" alt="Art Space IQ in Arabic, showing a painting workshop" width="1280" height="820" loading="lazy">
+    <a href="projects.html#face"><bdi class="number" dir="ltr">03</bdi>
+      <img src="images/face-off.jpg" width="1280" height="820" alt="">
+      <strong><span lang="en">Face Off</span><span lang="ar">فيس أوف</span></strong><i aria-hidden="true">→</i>
     </a>
-  </article>
+    <a href="projects.html#art"><bdi class="number" dir="ltr">04</bdi>
+      <img src="images/art-space.jpg" width="1280" height="820" alt="">
+      <strong><span lang="en">Art Space IQ</span><span lang="ar">آرت سبيس</span></strong><i aria-hidden="true">→</i>
+    </a>
+    <a href="projects.html#whatishappening"><bdi class="number" dir="ltr">05</bdi>
+      <img src="images/what-is-happening.jpg" width="1280" height="820" alt="">
+      <strong><span lang="en">What Is Happening</span><span lang="ar">ماذا يحدث؟</span></strong><i aria-hidden="true">→</i>
+    </a>
+  </div>
 </main>
-<footer><a href="https://github.com/Nachos0">@Nachos0 ↗</a><a href="#top">Back to top ↑</a></footer>
+<footer><a href="https://github.com/Nachos0"><bdi dir="ltr">@Nachos0 ↗</bdi></a>
+  <a href="projects.html"><span lang="en">View all projects →</span><span lang="ar">كل المشاريع ←</span></a>
+</footer>
 </body>
 </html>

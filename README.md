@@ -1,3 +1,7 @@
 # Mustafa Jawad
 
-[Selected projects](https://nachos0.github.io/) with screenshots of my work. Open `index.html` in a browser to preview the page. The layout uses plain CSS and each image links to the full-size screenshot.
+[Home](https://nachos0.github.io/) · [Projects](https://nachos0.github.io/projects.html)
+
+Two static HTML pages with Arabic and English text. The first visit uses the browser’s preferred supported language. The language switch remembers the choice on this device.
+
+Screenshots are in `images/`. The Karum dashboard uses sample data. IBM Plex Sans Arabic is included under the [SIL Open Font License](fonts/LICENSE.txt).
