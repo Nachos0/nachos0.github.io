@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290">
+<defs>
+<g id="tile" stroke="#172697" stroke-width="2" stroke-linejoin="round">
+<path fill="#3149e6" d="M28 79 160 12 292 79 160 146Z"/>
+<path fill="#142691" d="M28 79v15l132 67v-15Z"/>
+<path fill="#758dff" d="M292 79v15l-132 67v-15Z"/>
+</g></defs>
+<path fill="#e5e5df" d="M30 213 160 145 295 213 160 282Z"/>
+<use href="#tile" y="104"/><use href="#tile" y="55"/><use href="#tile" y="6"/>
+<g fill="none" stroke="#faf9f5" stroke-width="8" stroke-linecap="square" stroke-linejoin="round">
+<path d="m142 60-47 3 4 24m122-4 4 24-47 3m-47-6 58-38"/></g>
+</svg>
