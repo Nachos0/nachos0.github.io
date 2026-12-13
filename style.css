@@ -24,6 +24,9 @@ a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px }
 h2 { font-size: 1em; letter-spacing: -.025em }
 .intro p { font-size: clamp(20px, 2.1vw, 25px); line-height: 1.28; letter-spacing: -.035em }
 article { padding: 28px 0 38px; border-top: 1px solid; align-items: start }
+figure { margin: 0 }
+figcaption { margin-top: 7px; color: #51514d; font-size: 14px }
+section article + article { border-top-color: #b6b5af }
 .number { display: block; font-weight: bold; font-variant-numeric: tabular-nums }
 h3 { font-size: clamp(31px, 3.5vw, 42px); letter-spacing: -.055em; line-height: 1.05; margin: 10px 0 18px }
 .tools { margin-top: 16px; font-size: 15px; color: #51514d }
@@ -43,10 +46,11 @@ footer { border-top: 4px solid; padding: 20px 0 48px; font-size: 16px }
   .intro p { font-size: 19px }
   article { padding: 22px 0 28px }
   .info { display: contents }
-  h3 { margin: 0; grid-row: 1; padding-left: 2.6rem }
-  .number { grid-area: 1/1; align-self: center; justify-self: start }
+  h3 { margin: 0; padding-left: 0 }
+  .number { grid-row: 1; font-size: 14px }
+  h3 { grid-row: 2 }
   h3 { grid-column: 1 }
-  .photo { grid-row: 2 }
+  article > .photo, figure { grid-row: 3 }
   .links, .tools { margin-top: 0 }
 }
 

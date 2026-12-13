@@ -18,11 +18,12 @@
     <h2>Selected projects</h2>
     <p>I build web apps in Arabic and English. I’m finishing college and looking for a junior frontend or full-stack role.</p>
   </div>
+  <section aria-labelledby="talablink-title">
   <article id="talablink">
     <div class="info">
-      <span class="number" aria-hidden="true">01</span>
-      <h3>TalabLink</h3>
-      <p>A shop owner publishes a catalog and shares one link. Customers pick their items and send the whole order through WhatsApp. I built separate dashboards for sellers, sales reps and admins.</p>
+      <span class="number" aria-hidden="true">01 / A</span>
+      <h3 id="talablink-title">TalabLink</h3>
+      <p>Small shops share a catalog link. Customers fill a cart and send their order through WhatsApp. Sellers manage products and orders from a dashboard.</p>
       <p class="tools">Next.js, TypeScript, Prisma, PostgreSQL</p>
       <div class="links"><a href="https://github.com/Nachos0/talablink" aria-label="TalabLink source on GitHub">Source ↗</a></div>
     </div>
@@ -30,52 +31,53 @@
       <img src="talablink.jpg" alt="Arabic storefront introduction with a blue shopping bag" width="1280" height="820">
     </a>
   </article>
-  <article id="face">
+  <article id="application">
+    <div class="info">
+      <span class="number" aria-hidden="true">01 / B</span>
+      <h3>TalabLink for reps</h3>
+      <p>The second part of TalabLink is a short application for sales reps. It explains how commissions work in Iraqi Arabic and sends the completed form to Google Sheets.</p>
+      <p class="tools">TypeScript, Next.js, Zod</p>
+      <div class="links"><a href="https://repsapply-tl.vercel.app/">View page ↗</a> <a href="https://github.com/Nachos0/talablink-rep-application" aria-label="Sales rep application source on GitHub">Source ↗</a></div>
+    </div>
+    <a class="photo" href="application.jpg" aria-label="Enlarge Sales rep application screenshot">
+      <img src="application.jpg" alt="Arabic sales rep page with a sample restaurant listing" width="1280" height="820">
+    </a>
+  </article>
+</section>
+  <article id="karum">
     <div class="info">
       <span class="number" aria-hidden="true">02</span>
+      <h3>Karum</h3>
+      <p>A shop owner can order stock from a phone. On the other side, a supplier can check new orders, see what’s running low and compare sales across dates.</p>
+      <p class="tools">React, Flutter, C#, PostgreSQL</p>
+      <div class="links"><a href="https://github.com/Nachos0/karum-marketplace" aria-label="Karum source on GitHub">Source ↗</a></div>
+    </div>
+    <figure><a class="photo" href="karum.jpg" aria-label="Enlarge Karum screenshot">
+      <img src="karum.jpg" alt="Karum merchant dashboard with illustrative sales, orders and inventory data" width="1280" height="900" loading="lazy">
+    </a><figcaption>Merchant dashboard with sample data</figcaption></figure>
+  </article>
+  <article id="face">
+    <div class="info">
+      <span class="number" aria-hidden="true">03</span>
       <h3>Face Off</h3>
-      <p>Two friends get a secret face each. Ask questions, cross people off the board and guess who’s left. The server checks turns and only sends each player their own card.</p>
+      <p>Two friends each get a secret face. Ask yes or no questions and cross people off your board. A wrong guess gives your friend the next turn.</p>
       <p class="tools">React, Next.js, Redis</p>
       <div class="links"><a href="https://webgame-zeta.vercel.app/">Play ↗</a> <a href="https://github.com/Nachos0/face-off" aria-label="Face Off source on GitHub">Source ↗</a></div>
     </div>
     <a class="photo" href="face.jpg" aria-label="Enlarge Face Off screenshot">
-      <img src="face.jpg" alt="Face Off’s two-player room screen" width="1280" height="820">
+      <img src="face.jpg" alt="Face Off lobby with a contact sheet of portraits" width="1280" height="820" loading="lazy">
     </a>
   </article>
   <article id="art">
     <div class="info">
-      <span class="number" aria-hidden="true">03</span>
+      <span class="number" aria-hidden="true">04</span>
       <h3>Art Space IQ</h3>
-      <p>A bilingual site for a café that hosts art shows. Visitors can browse the gallery, check events and read the menu. Staff can change the listings without editing the site’s code.</p>
+      <p>A café and gallery site in Arabic and English. The staff can post exhibitions, update the menu and choose which artwork goes on the front page.</p>
       <p class="tools">Next.js, Tailwind CSS, Supabase</p>
       <div class="links"><a href="https://art-space-iq-demo.vercel.app/">Visit site ↗</a> <a href="https://github.com/Nachos0/art-space-iq" aria-label="Art Space IQ source on GitHub">Source ↗</a></div>
     </div>
     <a class="photo" href="art.jpg" aria-label="Enlarge Art Space IQ screenshot">
       <img src="art.jpg" alt="Art Space IQ in Arabic, showing a painting workshop" width="1280" height="820" loading="lazy">
-    </a>
-  </article>
-  <article id="application">
-    <div class="info">
-      <span class="number" aria-hidden="true">04</span>
-      <h3>TalabLink for reps</h3>
-      <p>An Arabic application page for sales reps. It explains the commission with a menu example, checks the form on the server and sends applications to Google Sheets.</p>
-      <p class="tools">TypeScript, Next.js, Zod</p>
-      <div class="links"><a href="https://repsapply-tl.vercel.app/">View page ↗</a> <a href="https://github.com/Nachos0/talablink-rep-application" aria-label="TalabLink for reps source on GitHub">Source ↗</a></div>
-    </div>
-    <a class="photo" href="application.jpg" aria-label="Enlarge TalabLink for reps screenshot">
-      <img src="application.jpg" alt="Arabic sales rep page with a sample restaurant listing" width="1280" height="820" loading="lazy">
-    </a>
-  </article>
-  <article id="karum">
-    <div class="info">
-      <span class="number" aria-hidden="true">05</span>
-      <h3>Karum</h3>
-      <p>A wholesale ordering project for Iraqi shops. Retailers use a Flutter app while suppliers manage orders in a web dashboard. Both connect to the same ASP.NET Core API.</p>
-      <p class="tools">React, Flutter, C#, PostgreSQL</p>
-      <div class="links"><a href="https://github.com/Nachos0/karum-marketplace" aria-label="Karum source on GitHub">Source ↗</a></div>
-    </div>
-    <a class="photo" href="karum.jpg" aria-label="Enlarge Karum screenshot">
-      <img src="karum.jpg" alt="The Arabic merchant sign-in screen for Karum" width="800" height="520" loading="lazy">
     </a>
   </article>
 </main>
