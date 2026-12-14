@@ -4,14 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title data-ar="مصطفى جواد — المشاريع">Mustafa Jawad — Projects</title>
-  <meta name="description" content="Web development projects by Mustafa Jawad, including Karum, What Is Happening, TalabLink, Face Off and Art Space IQ.">
+  <meta name="description" content="Mustafa Jawad’s personal notes on game development, system design and the software he builds.">
   <script src="language.js"></script>
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="notes.css">
 </head>
-<body id="top">
+<body class="projects" id="top">
 <header>
   <nav>
     <a href="index.html"><span lang="en">Home</span><span lang="ar">الرئيسية</span></a>
+    <a href="about.html"><span lang="en">About me</span><span lang="ar">عنّي</span></a>
+    <a href="thoughts.html"><span lang="en">Thoughts</span><span lang="ar">أفكار</span></a>
+    <a href="games.html"><span lang="en">Game development</span><span lang="ar">تطوير الألعاب</span></a>
     <a href="projects.html" aria-current="page"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
     <button id="language" hidden><span lang="ar">العربية</span><span lang="en">English</span></button>
   </nav>
@@ -20,9 +23,8 @@
 <main>
   <article id="karum">
     <div class="info">
-      <bdi class="number" dir="ltr">01</bdi>
       <h2 id="karum-title"><span lang="en">Karum</span><span lang="ar">كارم</span></h2>
-      <p><span lang="en">I built Karum’s Arabic dashboard for wholesale suppliers in Iraq. Merchants can see which orders need confirmation, check low stock and compare sales across dates. In the demo, try switching from a month to a week, then filter the latest orders by delivery status.</span><span lang="ar">صمّمت لوحة كارم لمورّدي الجملة في العراق. يتابع التاجر الطلبات التي تنتظر التأكيد، ويراجع الأصناف التي قاربت على النفاد، ويقارن المبيعات بين فترتين. جرّب تغيير الفترة من شهر إلى أسبوع، ثم صفِّ آخر الطلبات حسب حالة التسليم.</span></p>
+      <p><span lang="en">Karum reads the merchant’s orders from PostgreSQL through an ASP.NET Core API. The server counts every order but only adds delivered orders to sales. The React dashboard uses the same view for the live report and the demo. Only the data source changes.</span><span lang="ar">تقرأ واجهة كارم طلبات التاجر من قاعدة PostgreSQL عبر خادم ASP.NET Core. يحسب الخادم كل الطلبات، لكنه لا يضيف إلى المبيعات إلا ما تم تسليمه. تعرض لوحة React التقرير الفعلي والتجريبي بالواجهة نفسها، والفرق بينهما هو مصدر البيانات.</span></p>
       <p class="tools"><bdi dir="ltr">React, TypeScript, ASP.NET Core, PostgreSQL</bdi></p>
       <div class="links"><a href="https://nachos0.github.io/karum-marketplace/"><span lang="en">Try dashboard</span><span lang="ar">جرّب لوحة التاجر</span> ↗</a>
         <a href="https://github.com/Nachos0/karum-marketplace"><span lang="en">Source</span><span lang="ar">الكود</span> ↗</a>
@@ -35,9 +37,8 @@
   </article>
   <article id="whatishappening">
     <div class="info">
-      <bdi class="number" dir="ltr">02</bdi>
       <h2 id="whatishappening-title"><span lang="en">What Is Happening</span><span lang="ar">ماذا يحدث؟</span></h2>
-      <p><span lang="en">I built this for a quick check of the news without scrolling through a feed. Pick a country or topic and the site checks reports from the past 24 hours. It shows one major headline with sources when a story meets its threshold, and flags gaps when coverage is too thin to tell.</span><span lang="ar">صممت الموقع لمتابعة الأخبار بسرعة من دون تصفّح قائمة طويلة. اختر بلداً أو موضوعاً ليفحص الموقع تقارير آخر ٢٤ ساعة. إذا تجاوز خبر معيّن حدّ الأهمية يعرض الموقع عنوانه مع المصادر، وإذا كانت التغطية غير كافية يوضّح ذلك للقارئ.</span></p>
+      <p><span lang="en">A Node.js server groups reports from the last 24 hours by place and topic. It scores each story using its impact and coverage across sources. If the feeds go quiet, the system checks their freshness before deciding whether it can say anything at all.</span><span lang="ar">يجمع خادم Node.js تقارير آخر ٢٤ ساعة حسب المكان والموضوع. يقدّر أهمية كل خبر بناءً على أثره وتغطية المصادر المختلفة له. وعندما تقلّ الأخبار، يفحص النظام حداثة البيانات قبل أن يقرّر إن كانت كافية لإعطاء نتيجة.</span></p>
       <p class="tools"><bdi dir="ltr">Node.js, JavaScript, HTML, CSS</bdi></p>
       <div class="links"><a href="https://whatishappening.vercel.app/"><span lang="en">Visit site</span><span lang="ar">زيارة الموقع</span> ↗</a>
         <a href="https://github.com/Nachos0/whatishappening"><span lang="en">Source</span><span lang="ar">الكود</span> ↗</a>
@@ -50,9 +51,8 @@
   <section aria-labelledby="talablink-title">
   <article id="talablink">
     <div class="info">
-      <bdi class="number" dir="ltr">03 / A</bdi>
       <h2 id="talablink-title"><span lang="en">TalabLink</span><span lang="ar">رابط طلب</span></h2>
-      <p><span lang="en">A shop owner can put a whole catalog behind one link. Customers choose products and quantities, then send the order in a single WhatsApp message. I built separate dashboards so sellers can manage products and orders while sales reps help new shops get started.</span><span lang="ar">يجمع صاحب المحل منتجاته وأسعارها في رابط واحد يشاركه مع زبائنه. يختار الزبون المنتجات والكميات ويرسل الطلب كاملاً برسالة واتساب واحدة. صممت لوحة للبائع لإدارة المنتجات والطلبات، ولوحة للمندوب لمتابعة تسجيل المحلات الجديدة.</span></p>
+      <p><span lang="en">Each shop has a short name in its URL. Next.js uses it to look up the seller and load their catalog through Prisma. The browser keeps track of quantities and turns the cart into a WhatsApp message addressed to that seller.</span><span lang="ar">لكل متجر اسم قصير في الرابط. يستخدمه Next.js للعثور على البائع وجلب الكتالوج عبر Prisma. يحتفظ المتصفح بالكميات ويحوّل محتويات السلة إلى رسالة واتساب موجّهة إلى البائع.</span></p>
       <p class="tools"><bdi dir="ltr">Next.js, TypeScript, Prisma, PostgreSQL</bdi></p>
       <div class="links">
         <a href="https://github.com/Nachos0/talablink"><span lang="en">Source</span><span lang="ar">الكود</span> ↗</a>
@@ -64,9 +64,8 @@
   </article>
   <article id="application">
     <div class="info">
-      <bdi class="number" dir="ltr">03 / B</bdi>
       <h2 id="application-title"><span lang="en">TalabLink for reps</span><span lang="ar">رابط طلب للمندوبين</span></h2>
-      <p><span lang="en">The other part of TalabLink is a page for people who want to sell the service. I wrote the steps in Iraqi Arabic, from approaching a shop to getting paid. The form accepts Arabic numerals, checks the answers on the server and sends applications to Google Sheets.</span><span lang="ar">هذا الجزء من رابط طلب مخصص للراغبين بالعمل كمندوبي مبيعات. شرحت الخطوات باللهجة العراقية، من أول تواصل مع صاحب المحل إلى استلام العمولة. تقبل الاستمارة الأرقام العربية، ويتحقق الخادم من الإجابات قبل إرسال الطلبات إلى جداول بيانات جوجل.</span></p>
+      <p><span lang="en">The application form accepts Arabic and Latin digits. A Next.js route normalizes phone numbers and validates the answers with Zod. Valid submissions go to Google Sheets through a webhook that stays on the server.</span><span lang="ar">تقبل الاستمارة الأرقام العربية واللاتينية. يوحّد الخادم صيغة رقم الهاتف ويفحص الإجابات باستخدام Zod، ثم يرسل الطلبات الصحيحة إلى جداول بيانات جوجل عبر رابط محفوظ على الخادم.</span></p>
       <p class="tools"><bdi dir="ltr">Next.js, TypeScript, Zod</bdi></p>
       <div class="links"><a href="https://repsapply-tl.vercel.app/"><span lang="en">View page</span><span lang="ar">صفحة التقديم</span> ↗</a>
         <a href="https://github.com/Nachos0/talablink-rep-application"><span lang="en">Source</span><span lang="ar">الكود</span> ↗</a>
@@ -79,9 +78,8 @@
   </section>
   <article id="face">
     <div class="info">
-      <bdi class="number" dir="ltr">04</bdi>
       <h2 id="face-title"><span lang="en">Face Off</span><span lang="ar">فيس أوف</span></h2>
-      <p><span lang="en">Two friends join a room with a four-character code. Each gets a secret face from the same set of 24 portraits. Ask yes or no questions out loud and cross faces off your board. The server checks turns, while your crossed-out faces stay private in your browser.</span><span lang="ar">يدخل لاعبان إلى غرفة برمز من أربعة أحرف أو أرقام. يحصل كل منهما على شخصية سرية من بين ٢٤ صورة. يسأل كل لاعب أسئلة إجابتها نعم أو لا ويستبعد الصور من لوحته. ينظّم الخادم الأدوار، وتبقى اختيارات كل لاعب على جهازه.</span></p>
+      <p><span lang="en">A four-character code identifies a room in Redis. The server checks each guess against the current turn and sends each player their own secret face. Crossed-out portraits stay in the browser, so the other player can’t see your deductions.</span><span lang="ar">يحدّد رمز من أربع خانات غرفة اللعب في Redis. يتحقّق الخادم من الدور عند كل تخمين ويرسل لكل لاعب شخصيته السرية فقط. وتبقى الصور المستبعدة في المتصفح حتى لا يرى الخصم اختياراتك.</span></p>
       <p class="tools"><bdi dir="ltr">React, Next.js, Redis</bdi></p>
       <div class="links"><a href="https://webgame-zeta.vercel.app/"><span lang="en">Play</span><span lang="ar">العب</span> ↗</a>
         <a href="https://github.com/Nachos0/face-off"><span lang="en">Source</span><span lang="ar">الكود</span> ↗</a>
@@ -93,9 +91,8 @@
   </article>
   <article id="art">
     <div class="info">
-      <bdi class="number" dir="ltr">05</bdi>
       <h2 id="art-title"><span lang="en">Art Space IQ</span><span lang="ar">آرت سبيس</span></h2>
-      <p><span lang="en">An art gallery and café share a single website. Visitors can look through exhibitions, check upcoming events and read the menu in Arabic or English. The layout follows the reading direction, and staff can update listings and choose featured artwork from an admin page.</span><span lang="ar">موقع يجمع معرضاً فنياً ومقهى في مكان واحد. يتصفّح الزائر الأعمال الفنية ومواعيد الفعاليات وقائمة المقهى بالعربية أو الإنجليزية. يتغيّر اتجاه الصفحة مع اللغة، ويستطيع فريق المكان تحديث الفعاليات واختيار الأعمال التي تظهر في الصفحة الرئيسية.</span></p>
+      <p><span lang="en">The gallery, events and café menu read from Supabase. Staff update those records in an admin view. The site stores the language choice in the browser and changes the reading direction when you switch between Arabic and English.</span><span lang="ar">يجلب الموقع بيانات المعرض والفعاليات وقائمة المقهى من Supabase. يعدّل الفريق هذه البيانات من لوحة الإدارة. يحفظ المتصفح اختيار اللغة ويتغيّر اتجاه القراءة عند التبديل بين العربية والإنجليزية.</span></p>
       <p class="tools"><bdi dir="ltr">Next.js, Tailwind CSS, Supabase</bdi></p>
       <div class="links"><a href="https://art-space-iq-demo.vercel.app/"><span lang="en">Visit site</span><span lang="ar">زيارة الموقع</span> ↗</a>
         <a href="https://github.com/Nachos0/art-space-iq"><span lang="en">Source</span><span lang="ar">الكود</span> ↗</a>
@@ -106,8 +103,6 @@
     </figure>
   </article>
 </main>
-<footer><a href="https://github.com/Nachos0"><bdi dir="ltr">@Nachos0 ↗</bdi></a>
-  <a href="#top"><span lang="en">Back to top ↑</span><span lang="ar">العودة للأعلى ↑</span></a>
-</footer>
+<footer><a href="index.html"><span lang="en">Home</span><span lang="ar">الرئيسية</span></a><a href="https://github.com/Nachos0"><bdi>GitHub ↗</bdi></a></footer>
 </body>
 </html>

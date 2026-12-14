@@ -1,7 +1,7 @@
 # Mustafa Jawad
 
-[Home](https://nachos0.github.io/) · [Projects](https://nachos0.github.io/projects.html)
+[Personal site](https://nachos0.github.io/) with Arabic and English versions.
 
-Two static HTML pages with Arabic and English text. The first visit uses the browser’s preferred supported language. The language switch remembers the choice on this device.
+Edit the text directly in index.html, about.html, thoughts.html, games.html or projects.html. To add a note, copy an article in thoughts.html or games.html and give the article and its heading link a matching new ID. The language switch uses the lang attributes on each pair of spans.
 
-Screenshots are in `images/`. The Karum dashboard uses sample data. IBM Plex Sans Arabic is included under the [SIL Open Font License](fonts/LICENSE.txt).
+The site uses notes.css and language.js. Screenshots live in images/. The [IBM Plex Sans Arabic license](fonts/LICENSE.txt) is included with the fonts.
